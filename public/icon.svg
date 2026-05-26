@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <rect width="500" height="500" fill="#2F5FE3"/>
+  <circle cx="250" cy="250" r="140" fill="#E6E6E6"/>
+  <text x="250" y="305"
+        text-anchor="middle"
+        font-family="Arial Black, Arial, sans-serif"
+        font-size="170"
+        font-weight="900"
+        fill="#2F5FE3">QR</text>
+</svg>
